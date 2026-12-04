@@ -1,0 +1,41 @@
+@import "@fontsource-variable/geist";
+
+:root {
+  font-family: "Geist Variable", Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #202b3c;
+  background: #f7f8fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --ink: #202b3c;
+  --muted: #7d8798;
+  --line: #e9edf3;
+  --blue: #5368e8;
+  --blue-dark: #4055d3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  color: #25345d;
+  background: #dfe5ff;
+}

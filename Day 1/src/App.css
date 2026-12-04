@@ -1,0 +1,233 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #172033;
+  background: #f3f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 48px 20px;
+}
+
+.user-card {
+  width: 100%;
+  max-width: 620px;
+  padding: 36px;
+  background: #fff;
+  border: 1px solid #e6eaf1;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgb(26 42 74 / 7%);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #5666d8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: 32px;
+}
+
+.intro {
+  margin-bottom: 28px;
+  color: #687386;
+}
+
+.user-form {
+  display: grid;
+  gap: 10px;
+  padding: 22px;
+  background: #f8f9fc;
+  border: 1px solid #e8ebf2;
+  border-radius: 12px;
+}
+
+.user-form h2,
+.list-heading h2 {
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+
+.user-form label {
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.user-form input,
+.user-form select {
+  width: 100%;
+  padding: 11px 12px;
+  color: #172033;
+  background: #fff;
+  border: 1px solid #d8deea;
+  border-radius: 7px;
+}
+
+.user-form input:focus,
+.user-form select:focus {
+  border-color: #5666d8;
+  outline: 2px solid rgb(86 102 216 / 15%);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.form-row > div {
+  display: grid;
+  gap: 10px;
+}
+
+.primary-button {
+  margin-top: 8px;
+  padding: 12px;
+  color: #fff;
+  font-weight: 700;
+  background: #5666d8;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  background: #4554c2;
+}
+
+.primary-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.error-message {
+  margin: 16px 0 0;
+  padding: 12px;
+  color: #a4262c;
+  background: #fff0f0;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.users-section {
+  margin-top: 30px;
+}
+
+.list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.list-heading span {
+  min-width: 26px;
+  padding: 4px 8px;
+  color: #5666d8;
+  text-align: center;
+  background: #eef0ff;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.empty-message {
+  padding: 18px;
+  color: #687386;
+  text-align: center;
+  border: 1px dashed #d8deea;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.user-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.user-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #e8ebf2;
+  border-radius: 8px;
+}
+
+.user-details {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.user-details span,
+.user-details small {
+  overflow-wrap: anywhere;
+  color: #687386;
+}
+
+.user-details span {
+  font-size: 14px;
+}
+
+.user-details small {
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.delete-button {
+  padding: 8px 10px;
+  color: #b4232d;
+  background: #fff;
+  border: 1px solid #f0c9cc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #fff4f4;
+}
+
+@media (max-width: 520px) {
+  .page {
+    padding: 20px 12px;
+  }
+
+  .user-card {
+    padding: 22px 16px;
+  }
+}
